@@ -14,6 +14,15 @@
     }
   };
   const showFallback = () => video.parentElement.classList.add('media-error');
+  // The init guard can fire before a source is resolved; a decoded frame clears it.
+  const clearFallback = () => {
+    if (!video.error && video.networkState !== HTMLMediaElement.NETWORK_NO_SOURCE
+        && video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+      video.parentElement.classList.remove('media-error');
+    }
+  };
+  video.addEventListener('loadeddata', clearFallback);
+  video.addEventListener('playing', clearFallback);
   video.addEventListener('error', showFallback);
   video.querySelector('source')?.addEventListener('error', showFallback);
   // A fast failure can land before this script runs; NETWORK_NO_SOURCE is the only

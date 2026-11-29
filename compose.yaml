@@ -1,0 +1,25 @@
+services:
+  site:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
+
+  backend:
+    build: ./server
+    # nginx proxies to 127.0.0.1:8000; share the site container's network
+    # namespace so the loopback address is the same one Gunicorn binds.
+    network_mode: service:site
+    depends_on:
+      - site
+    environment:
+      FG_DB_PATH: /data/analytics.sqlite3
+      FG_ADMIN_USER: ${FG_ADMIN_USER:?set FG_ADMIN_USER in the environment}
+      FG_ADMIN_HASH: ${FG_ADMIN_HASH:?set FG_ADMIN_HASH in the environment}
+      FG_PUBLIC_ORIGIN: ${FG_PUBLIC_ORIGIN:-https://flutterguard.dev}
+    volumes:
+      - fg-analytics:/data
+    restart: unless-stopped
+
+volumes:
+  fg-analytics:

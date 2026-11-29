@@ -18,6 +18,7 @@ COPY assets/app/inventory.webp assets/app/icon-512.png assets/app/demo.mp4 asset
 COPY assets/brand/ /usr/share/nginx/html/assets/brand/
 COPY assets/fonts/manrope-latin.woff2 assets/fonts/OFL.txt /usr/share/nginx/html/assets/fonts/
 
+# Public site stays standalone-capable; compose.yaml adds the private backend.
 EXPOSE 80
 
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \

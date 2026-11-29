@@ -16,7 +16,9 @@ The CLI runs locally and reads the APK you pass to it. It writes reports to the 
 
 ## This website
 
-The site is static. It sets no cookies, has no login and no contact form, and stores nothing about a visit on the server. Analytics are provided by Cloudflare Web Analytics, which reports aggregate page views and performance without cookies, without fingerprinting and without cross-site tracking. The beacon records the page path, referrer, country and basic device class in aggregate.
+The public site sets no cookies, has no login and no contact form. Our own server keeps only daily aggregate counters: one count for an explicitly consented CLI completion event, and counts for a fixed allowlist of public page routes. It stores no query strings, headers, IP addresses, referrers, raw events, user or installation identifiers. Public route counts are untrusted and bot-influenced and cannot identify visitors or verified scans. Counters are kept for 90 days in UTC; pausing collection stops both sources without deleting stored counts.
+
+Analytics are also provided by Cloudflare Web Analytics, which reports aggregate page views and performance without cookies, without fingerprinting and without cross-site tracking. The beacon records the page path, referrer, country and basic device class in aggregate. That service is separate from our own counters, and no other third-party tracking tool is embedded by this project.
 
 Server logs at the host and at Cloudflare necessarily process IP addresses to deliver the page and defend against abuse. They are retained under those providers' policies, not copied into a separate analytics store by this project.
 

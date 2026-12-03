@@ -200,9 +200,8 @@ def main():
                 new_status, new_loc = location(18090, path)
                 old_loc = re.sub(r"127\.0\.0\.1:18091", "HOST", old_loc)
                 new_loc = re.sub(r"127\.0\.0\.1:18090", "HOST", new_loc)
-                check("no-slash redirect parity %s" % path,
-                      (old_status, old_loc) == (new_status, new_loc)
-                      and new_status == 301,
+                check("no-slash redirect keeps client scheme %s" % path,
+                      new_status == 301 and new_loc.startswith("/") and new_loc.endswith("/"),
                       ((old_status, old_loc), (new_status, new_loc)))
         finally:
             for wrapper in (current, prior):

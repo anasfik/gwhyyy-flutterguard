@@ -105,6 +105,12 @@ def main(args):
         response = page.goto(base, wait_until="load")
         page.evaluate("document.fonts.ready")
         check("homepage 200", response.status == 200)
+        scheme = urlparse(base).scheme
+        for gpath in [g.rstrip("/") for g in GUIDES]:
+            r = context.request.get(base + gpath, max_redirects=0)
+            loc = r.headers.get("location", "")
+            parsed = urlparse(loc)
+            check(f"guide redirect keeps {scheme} {gpath}", r.status == 301 and (not parsed.scheme or parsed.scheme == scheme), loc)
         check_code_blocks(page, "/", check)
         check("one accurate H1", page.locator("h1").all_text_contents() == ["See what ships in your Flutter app."])
         get_cta = page.locator('.hero a.get-cta[href="#get-started"]')

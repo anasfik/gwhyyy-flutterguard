@@ -37,20 +37,20 @@ Icon: https://flutterguard.dev/icon-512.png
 Gallery: https://flutterguard.dev/og-image.png (replace with device screenshots before Product Hunt)
 Video: https://flutterguard.dev/assets/app/demo.mp4 (recorded before the current build)
 
-## Awesome-list PRs (opened 2026-11-02; extended 2026-11-18)
+## Awesome-list PRs (opened 2026-11-02; extended 2026-11-18; states re-verified 2026-12-10: 5 merged, 8 open, 0 comments on open PRs)
 
 | List | Section | PR | State |
 |---|---|---|---|
-| Schmiemandev/awesome-flutter-security | Static & Dynamic Analysis | https://github.com/Schmiemandev/awesome-flutter-security/pull/1 | open |
-| ashishb/android-security-awesome | App Vulnerability Scanners | https://github.com/ashishb/android-security-awesome/pull/333 | open |
+| Schmiemandev/awesome-flutter-security | Static & Dynamic Analysis | https://github.com/Schmiemandev/awesome-flutter-security/pull/1 | merged |
+| ashishb/android-security-awesome | App Vulnerability Scanners | https://github.com/ashishb/android-security-awesome/pull/333 | merged |
 | vaib25vicky/awesome-mobile-security | Android, Static Analysis | https://github.com/vaib25vicky/awesome-mobile-security/pull/41 | open |
-| saeidshirazi/awesome-android-security | Tools, Static Analysis | https://github.com/saeidshirazi/awesome-android-security/pull/52 | open |
+| saeidshirazi/awesome-android-security | Tools, Static Analysis | https://github.com/saeidshirazi/awesome-android-security/pull/52 | merged |
 | 8kSec/awesome-mobile-security | 1. Tools, Android Scanning & Automated Analysis | https://github.com/8kSec/awesome-mobile-security/pull/1 | open (2026-11-18) |
 | NetKingJ/awesome-android-security | Tools, Static / Dynamic Analysis | https://github.com/NetKingJ/awesome-android-security/pull/3 | open (2026-11-18) |
 | user1342/Awesome-Android-Reverse-Engineering | Tools, Static Analysis Tools | https://github.com/user1342/Awesome-Android-Reverse-Engineering/pull/13 | open (2026-11-18) |
-| ByteHackr/AwesomeMobilePentest | Android, Reverse Engineering and Static Analysis | https://github.com/ByteHackr/AwesomeMobilePentest/pull/3 | open (2026-11-18) |
+| ByteHackr/AwesomeMobilePentest | Android, Reverse Engineering and Static Analysis | https://github.com/ByteHackr/AwesomeMobilePentest/pull/3 | merged |
 | kyawthiha7/Mobile-App-Pentest | Android, Tools | https://github.com/kyawthiha7/Mobile-App-Pentest/pull/3 | open (2026-11-18) |
-| VoltAgent/awesome-agent-skills | Community Skills, Development and Testing | https://github.com/VoltAgent/awesome-agent-skills/pull/1444 | open (2026-11-18) |
+| VoltAgent/awesome-agent-skills | Community Skills, Development and Testing | https://github.com/VoltAgent/awesome-agent-skills/pull/1444 | merged |
 | Solido/awesome-flutter | Open Source Apps, Top | https://github.com/Solido/awesome-flutter/pull/1094 | open (2026-11-18) |
 | enaqx/awesome-pentest | Static Analyzers | https://github.com/enaqx/awesome-pentest/pull/786 | open (2026-11-18) |
 | sbilly/awesome-security | Endpoint, Mobile / Android / iOS | https://github.com/sbilly/awesome-security/pull/831 | open (2026-11-18) |

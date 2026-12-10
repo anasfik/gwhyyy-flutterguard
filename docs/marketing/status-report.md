@@ -15,9 +15,9 @@ Every figure below was observed, not estimated.
   `/changelog/`, `/about/`, `/contact/`, `/privacy/`.
 - Discovery files: `sitemap.xml` (11 URLs), `robots.txt`, `llms.txt`, `llms-full.txt`,
   `feed.xml`, `.well-known/ai-catalog.json`, IndexNow key at the site root.
-- Repo: `anasfik/gwhyyy-flutterguard`, branches `main` and `work/app-landing` identical at
-  `970dcee`; container `gwhyyy-flutterguard-local` healthy on port 8081 behind nginx and
-  Cloudflare.
+- Repo (as of 2026-11-18): `anasfik/gwhyyy-flutterguard`, branches `main` and
+  `work/app-landing` identical at `970dcee`; container `gwhyyy-flutterguard-local`
+  healthy on port 8081 behind nginx and Cloudflare.
 
 ### Verification
 
@@ -51,8 +51,9 @@ before submission:
 Other surfaces updated: app repo README (Play, APK, website, guides, checklist, corpus,
 privacy), `skill/SKILL.md` references, `docs/METHODOLOGY.md`, `CORPUS.md`.
 
-Publish-ready drafts exist in `docs/marketing/publish-drafts.md` for Hacker News,
-r/FlutterDev and dev.to. None has been posted.
+Publish-ready drafts existed in `docs/marketing/publish-drafts.md` for Hacker News,
+r/FlutterDev and dev.to as of 2026-11-18. Since then the dev.to terminal-APK article
+was published (2026-11-21); the Hacker News and r/FlutterDev drafts remain unposted.
 
 ## 3. Search Console
 

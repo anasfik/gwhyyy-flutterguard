@@ -81,7 +81,7 @@ unless checked again.
 > present in the artifact, not whether it is exploitable or whether a credential
 > works.
 >
-> Android APK: https://github.com/anasfik/FlutterGuard/releases/tag/v0.4.0
+> Android APK: https://github.com/anasfik/FlutterGuard/releases/latest
 > CLI setup and limits: https://flutterguard.dev/cli/
 > Site: https://flutterguard.dev/
 

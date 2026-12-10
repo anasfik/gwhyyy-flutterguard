@@ -12,7 +12,7 @@ budget or a replacement for the separate long-form marketing strategy.
 | Public content | 12 canonical pages after this rework, including the new `/cli/` guide |
 | Search | GSC page rows: 4 clicks / 180 impressions, 2026-10-21 through 2026-11-17 |
 | Search opportunity | `/proguard-flutter/`: 49 impressions, 0 clicks, average position 15.1 |
-| Measurement | Existing Cloudflare page-view beacon and GSC; no verified FlutterGuard PostHog dataset |
+| Measurement | Existing Cloudflare page-view beacon and GSC; first-party aggregate route and Play-click counters in `server/app.py` (no referrers or identifiers); no verified PostHog dashboard read |
 | Unknown | Install conversions, CLI adoption, retention, paid budget and current third-party referral performance |
 
 These are small samples, not a basis for traffic forecasts. See the dated audit

@@ -28,11 +28,11 @@ nothing measurable is not on the list.
    drop both into `docs/marketing/`.
 
 2. **Play Console release permission — bring the Play build up to date.**
-   The hero button on the site installs a build that lags the GitHub release, as
-   observed on the Play listing in November 2026. Play installs therefore miss
-   the CLI/JSON/SARIF work the site describes. This is the largest single reach
-   defect and only the owner can clear it. Needs an upload key or Play App
-   Signing access, plus a completed release review.
+   The Play listing was updated in late November 2026 and carries the current
+   CLI/JSON/SARIF feature set; it trails the newest GitHub build by a patch
+   release, so parity is close but releases still land independently. Keeping
+   Play current needs an upload key or Play App Signing access, plus a
+   completed release review.
 
 3. **PostHog project read access** (personal API key, or a screenshot of the
    project home). Unlocks: whether the Play buttons are actually clicked, and
@@ -45,7 +45,7 @@ nothing measurable is not on the list.
 | Bing Webmaster Tools | free, ownership token | Bing index status, its own query data | Low: IndexNow already feeds Bing; GSC does not feed it, so it is additive at the margin |
 | GitLab account | free | F-Droid submission | Needed only when the app is F-Droid ready; prep is done |
 | Product Hunt maker profile | free | a launch moment | Plan exists, unposted; one-shot, so timing matters more than access |
-| Reddit account | free | r/FlutterDev draft | Owner previously skipped; 2 organic threads already rank and are the top external referrer |
+| Reddit account | free | r/FlutterDev draft | Owner previously skipped; referral performance is not instrumented on this site (no referrer is stored), so any ranking claim needs a dated source |
 | Hacker News account | free | Show HN draft | Owner previously skipped; best fit is a current-build follow-up, not a relaunch |
 | dev.to profile fields | manual, 2 min | author bio and links beside both articles | Forem API cannot edit profile fields |
 | Cloudflare Web Analytics dashboard | already owned | referrers and top paths | No query tool in the MCP; needs a browser session or a Cloudflare GraphQL token |

@@ -42,12 +42,12 @@ it is marked unmeasured instead of estimated.
 | Query | Intent | Target | State |
 | --- | --- | --- | --- |
 | flutter guard | Branded, navigational | `/` | Position 3 |
-| flutter security | Informational, broad | `/flutter-security/` | Page shipped, not yet indexed |
-| flutter vulnerabilities | Informational, checklist | `/flutter-security/` | Page shipped, not yet indexed |
-| how do i find security vulnerabilities in flutter and react native applications? | Long-tail how-to | `/flutter-security/`, then `/flutter-apk-inspection/` | Page shipped, not yet indexed |
-| proguard flutter | Informational, tooling confusion | `/proguard-flutter/` | Page shipped, not yet indexed |
-| how to inspect a flutter apk | Informational, how-to (unmeasured) | `/flutter-apk-inspection/` | Page shipped, not yet indexed |
-| mobsf alternative | Commercial comparison (unmeasured) | `/mobsf-alternative/` | Page shipped, not yet indexed |
+| flutter security | Informational, broad | `/flutter-security/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
+| flutter vulnerabilities | Informational, checklist | `/flutter-security/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
+| how do i find security vulnerabilities in flutter and react native applications? | Long-tail how-to | `/flutter-security/`, then `/flutter-apk-inspection/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
+| proguard flutter | Informational, tooling confusion | `/proguard-flutter/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
+| how to inspect a flutter apk | Informational, how-to (unmeasured) | `/flutter-apk-inspection/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
+| mobsf alternative | Commercial comparison (unmeasured) | `/mobsf-alternative/` | Page shipped (indexed state as of 2026-11-02; see addendum below) |
 | seguridad flutter | Spanish, informational | none | Gap: not targeted |
 
 `seguridad flutter` is recorded demand with no Spanish content. It stays a gap until the
@@ -78,7 +78,7 @@ then show the APK-layer method.
 
 - Homepage `#guides` section links all four pages; the navbar points at `#guides`.
 - Each guide links the other three and the homepage in its "Continue reading" block.
-- Every guide ends with the same install action: GitHub APK release, then source.
+- Every guide ends with the same install action: Google Play badge first, GitHub APK as the quiet fallback.
 - Breadcrumbs on each guide return to the homepage.
 
 No orphan pages, no cross-links to unrelated sections.
@@ -122,7 +122,7 @@ or removed rather than multiplied.
 - Keep the claims discipline from `launch-kit.md`: a finding is a lead, not a verdict. Static
   inspection shows what shipped, not what is exploitable.
 - No keyword stuffing, no doorway pages, no invented statistics or volumes.
-- The Play listing is live; link it as the primary install path with the GitHub APK as fallback.
+- The Play listing is live; on the site the Play badge is primary with the GitHub APK as fallback. Announcements link the latest GitHub release until Play parity with the newest GitHub build is verified.
 - Every page keeps the offline, no-account, MIT facts accurate.
 
 ## Addendum: 2026-11-18
